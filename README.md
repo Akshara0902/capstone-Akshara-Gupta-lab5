@@ -35,7 +35,7 @@ Meaningful `alt` text on every image, `aria-label` on nav and icon links, every 
 ## How to open
 1. Download or clone this repository.
 2. Double-click `index.html` to open it in any browser (internet needed only for Google Fonts).
-3. GitHub Pages link (optional): `https://akshara0902.github.io/<repo-name>/`
+3. GitHub Pages link: `https://akshara0902.github.io/capstone-Akshara-Gupta-lab5/`
 
 ## Folder structure
 ```
