@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wanderly Tours - handpicked tour packages, itineraries and easy inquiry for your next trip.">
+  <title>Wanderly Tours | Travel Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Wanderly Tours home">
+      <svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0e7c86"/><path d="M5 13l14-6-5 12-2-5z" fill="#fff"/></svg>
+      <span>Wanderly Tours</span>
+    </a>
+    <nav aria-label="Primary navigation">
+      <ul class="nav-list">
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#itinerary">Itinerary</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#inquiry">Inquiry</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <h1 id="hero-title">Discover the world, one journey at a time</h1>
+        <p>Handpicked tour packages, local guides and stress-free planning for every budget.</p>
+        <a class="btn" href="#packages">Explore Packages</a>
+      </div>
+    </section>
+
+    <!-- ============ PACKAGES ============ -->
+    <section class="section" id="packages" aria-labelledby="packages-title">
+      <h2 id="packages-title">Popular Tour Packages</h2>
+      <p class="section-sub">Pick a destination that matches your mood.</p>
+
+      <!-- Filters (visual only, no JavaScript needed) -->
+      <aside class="filters" aria-label="Package filters">
+        <ul>
+          <li><a href="#packages" class="chip active">All</a></li>
+          <li><a href="#packages" class="chip">Beach</a></li>
+          <li><a href="#packages" class="chip">Mountains</a></li>
+          <li><a href="#packages" class="chip">City</a></li>
+        </ul>
+      </aside>
+
+      <div class="card-grid">
+        <article class="card">
+          <img src="images/bali.jpg" alt="Green rice terraces and palm trees at sunset in Bali" loading="lazy">
+          <div class="card-body">
+            <h3>Bali Escape</h3>
+            <p class="meta">5 days / 4 nights</p>
+            <ul class="features">
+              <li>Return flights</li>
+              <li>4-star beach resort</li>
+              <li>Temple and rice-terrace tour</li>
+            </ul>
+            <p class="price">&#8377;62,999 <small>per person</small></p>
+            <a class="btn btn-small" href="#inquiry">Book Now</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/paris.jpg" alt="Eiffel Tower lit up at dusk above the Trocadero fountains in Paris" loading="lazy">
+          <div class="card-body">
+            <h3>Paris Romance</h3>
+            <p class="meta">6 days / 5 nights</p>
+            <ul class="features">
+              <li>Seine river cruise</li>
+              <li>Louvre skip-the-line entry</li>
+              <li>Central boutique hotel</li>
+            </ul>
+            <p class="price">&#8377;1,24,999 <small>per person</small></p>
+            <a class="btn btn-small" href="#inquiry">Book Now</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/swiss.jpg" alt="Snow-capped Swiss Alps above a lake and a meadow of white flowers" loading="lazy">
+          <div class="card-body">
+            <h3>Swiss Alps Adventure</h3>
+            <p class="meta">7 days / 6 nights</p>
+            <ul class="features">
+              <li>Scenic train passes</li>
+              <li>Jungfraujoch excursion</li>
+              <li>Breakfast and dinner included</li>
+            </ul>
+            <p class="price">&#8377;1,59,999 <small>per person</small></p>
+            <a class="btn btn-small" href="#inquiry">Book Now</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="images/maldives.jpg" alt="Thatched-roof overwater villa on turquoise water at sunset in the Maldives" loading="lazy">
+          <div class="card-body">
+            <h3>Maldives Getaway</h3>
+            <p class="meta">4 days / 3 nights</p>
+            <ul class="features">
+              <li>Overwater villa stay</li>
+              <li>Snorkelling session</li>
+              <li>All meals included</li>
+            </ul>
+            <p class="price">&#8377;89,999 <small>per person</small></p>
+            <a class="btn btn-small" href="#inquiry">Book Now</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ ITINERARY ============ -->
+    <section class="section alt" id="itinerary" aria-labelledby="itinerary-title">
+      <h2 id="itinerary-title">Sample Itinerary: Bali Escape</h2>
+      <p class="section-sub">Tap a day to see the plan.</p>
+      <div class="accordion">
+        <details open>
+          <summary>Day 1 - Arrival and Beach Evening</summary>
+          <ol>
+            <li>Airport pickup and hotel check-in</li>
+            <li>Welcome drink at the resort</li>
+            <li>Sunset walk at Seminyak beach</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Day 2 - Temples and Culture</summary>
+          <ol>
+            <li>Visit Uluwatu Temple</li>
+            <li>Traditional Kecak fire dance</li>
+            <li>Local dinner at Jimbaran Bay</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Day 3 - Ubud and Rice Terraces</summary>
+          <ol>
+            <li>Tegalalang rice-terrace walk</li>
+            <li>Monkey Forest visit</li>
+            <li>Free time for shopping</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Day 4 - Water Adventures</summary>
+          <ol>
+            <li>Snorkelling at Nusa Penida</li>
+            <li>Beach club lunch</li>
+            <li>Farewell dinner</li>
+          </ol>
+        </details>
+        <details>
+          <summary>Day 5 - Departure</summary>
+          <ol>
+            <li>Breakfast and checkout</li>
+            <li>Airport drop</li>
+          </ol>
+        </details>
+      </div>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <h2 id="reviews-title">What Our Travellers Say</h2>
+      <div class="card-grid reviews">
+        <article class="review">
+          <p class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <blockquote>"Everything was planned perfectly. The Bali trip was the best holiday our family has had."</blockquote>
+          <p class="reviewer"><span class="avatar" aria-hidden="true">R</span> Riya Sharma, Delhi</p>
+        </article>
+        <article class="review">
+          <p class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          <blockquote>"Great guides and smooth bookings. The Swiss train passes saved us so much hassle."</blockquote>
+          <p class="reviewer"><span class="avatar" aria-hidden="true">A</span> Arjun Mehta, Mumbai</p>
+        </article>
+        <article class="review">
+          <p class="stars" aria-label="4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>
+          <blockquote>"Good value for money and quick replies from the team. Would book again."</blockquote>
+          <p class="reviewer"><span class="avatar" aria-hidden="true">S</span> Sana Khan, Pune</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ INQUIRY FORM ============ -->
+    <section class="section alt" id="inquiry" aria-labelledby="inquiry-title">
+      <h2 id="inquiry-title">Send Us an Inquiry</h2>
+      <p class="section-sub">Tell us your plan and we will reply within 24 hours.</p>
+      <form class="inquiry-form" action="#" method="post">
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+        <div class="field">
+          <label for="phone">Phone</label>
+          <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210">
+        </div>
+        <div class="field">
+          <label for="destination">Destination</label>
+          <select id="destination" name="destination" required>
+            <option value="">Choose a package</option>
+            <option>Bali Escape</option>
+            <option>Paris Romance</option>
+            <option>Swiss Alps Adventure</option>
+            <option>Maldives Getaway</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="travellers">Travellers</label>
+          <input type="number" id="travellers" name="travellers" min="1" max="20" value="2" required>
+        </div>
+        <div class="field">
+          <label for="date">Travel date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+        <div class="field full">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" placeholder="Any special requests?"></textarea>
+        </div>
+        <button type="submit" class="btn full">Send Inquiry</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <h2 class="footer-brand">Wanderly Tours</h2>
+        <p>Making travel simple, safe and memorable.</p>
+      </div>
+      <address>
+        <a href="mailto:hello@wanderlytours.example">hello@wanderlytours.example</a><br>
+        <a href="tel:+911234567890">+91 12345 67890</a>
+      </address>
+      <ul class="social" aria-label="Social media links">
+        <li><a href="#" aria-label="Facebook"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8V6c0-1 .3-1.5 1.6-1.5H17V1h-2.6C11.400 1 10 2.800 10 5.600V8H7.500v3.500H10V23h4V11.500h2.800L17.300 8z"/></svg></a></li>
+        <li><a href="#" aria-label="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.500" cy="6.500" r="1" fill="currentColor"/></svg></a></li>
+        <li><a href="#" aria-label="X (Twitter)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20"/></svg></a></li>
+      </ul>
+    </div>
+    <p class="copy">&copy; 2026 Wanderly Tours. Student project by Akshara Gupta.</p>
+  </footer>
+</body>
+</html>
